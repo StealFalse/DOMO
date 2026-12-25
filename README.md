@@ -48,30 +48,29 @@ DOMO — информационная система для продажи ме�
 
 ## Структура проекта
 domo/
-├── index.php # Главная
-├── catalog.php # Каталог
-├── basket.php # Корзина
-├── profile.php # Профиль / личный кабинет
-├── support.php # Поддержка
-├── style.css # Стили
-├── script.js # Клиентская логика
+├── index.php
+├── catalog.php
+├── basket.php
+├── profile.php
+├── support.php
+├── style.css
+├── script.js
 ├── php/
-│ ├── connect.php # Подключение к БД
-│ ├── header.php # Шапка
-│ ├── footer.php # Подвал
-│ ├── logic_profile.php # Логика профиля
-│ ├── logic_basket.php # Логика корзины и заказа
-│ ├── logic_support.php # Логика поддержки
-│ ├── add_to_basket.php # Добавление в корзину
-│ ├── basket_action.php # Изменение количества
-│ ├── block_profile_account.php
-│ ├── block_profile_orders.php
-│ ├── block_profile_admin.php
-│ └── modal_profile_*.php
-├── fonts/ # Шрифты
-├── image/ # Изображения
-└── domo_db.sql # Дамп базы данных
-
+│   ├── connect.php
+│   ├── header.php
+│   ├── footer.php
+│   ├── logic_profile.php
+│   ├── logic_basket.php
+│   ├── logic_support.php
+│   ├── add_to_basket.php
+│   ├── basket_action.php
+│   ├── block_profile_account.php
+│   ├── block_profile_orders.php
+│   ├── block_profile_admin.php
+│   └── modal_profile_*.php
+├── fonts/
+├── image/
+└── domo_db.sql
 
 ---
 
@@ -107,12 +106,6 @@ domo/
 - Вывод данных — через `htmlspecialchars`
 - Разграничение доступа по ролям
 - HTML-валидация форм (`pattern`, `required`, `minlength`, `maxlength`)
-
----
-
-## Скриншоты
-
-*(добавить скриншоты главной, каталога, корзины, профиля, поддержки и админ-панели)*
 
 ---
 
