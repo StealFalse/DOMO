@@ -46,34 +46,6 @@ DOMO — информационная система для продажи ме�
 
 ---
 
-## Структура проекта
-domo/
-├── index.php
-├── catalog.php
-├── basket.php
-├── profile.php
-├── support.php
-├── style.css
-├── script.js
-├── php/
-│   ├── connect.php
-│   ├── header.php
-│   ├── footer.php
-│   ├── logic_profile.php
-│   ├── logic_basket.php
-│   ├── logic_support.php
-│   ├── add_to_basket.php
-│   ├── basket_action.php
-│   ├── block_profile_account.php
-│   ├── block_profile_orders.php
-│   ├── block_profile_admin.php
-│   └── modal_profile_*.php
-├── fonts/
-├── image/
-└── domo_db.sql
-
----
-
 ## База данных
 
 База `domo_db` включает таблицы:
